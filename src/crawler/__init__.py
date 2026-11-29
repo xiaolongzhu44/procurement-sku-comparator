@@ -1,0 +1,65 @@
+"""Online market price crawler package for 采购SKU价格合理性比价系统."""
+
+from src.crawler.base import (
+    BasePriceSource,
+    CaptchaBlockedError,
+    CrawlerConfig,
+    CrawlSkuOutcome,
+    SourceConfig,
+    SourceFetchError,
+    SourceInfo,
+    SourceTestResult,
+)
+from src.crawler.engine import LogCallback, PriceCrawlerEngine, ProgressCallback
+from src.crawler.price_cleaner import (
+    build_search_queries,
+    build_search_query,
+    clean_text,
+    compute_relevance_score,
+    extract_model_codes,
+    extract_price,
+    extract_prices_from_snippet,
+    normalize_url,
+)
+from src.crawler.sources import (
+    SOURCE_REGISTRY,
+    BaiduB2BSource,
+    BingShoppingSource,
+    DangdangSource,
+    SmzdmSource,
+    SuningSource,
+    create_source,
+    get_default_source_ids,
+    list_available_sources,
+)
+
+__all__ = [
+    "BasePriceSource",
+    "CaptchaBlockedError",
+    "SourceFetchError",
+    "SourceInfo",
+    "SourceConfig",
+    "CrawlerConfig",
+    "SourceTestResult",
+    "CrawlSkuOutcome",
+    "PriceCrawlerEngine",
+    "ProgressCallback",
+    "LogCallback",
+    "SmzdmSource",
+    "BaiduB2BSource",
+    "DangdangSource",
+    "SuningSource",
+    "BingShoppingSource",
+    "SOURCE_REGISTRY",
+    "list_available_sources",
+    "get_default_source_ids",
+    "create_source",
+    "build_search_query",
+    "build_search_queries",
+    "extract_price",
+    "extract_prices_from_snippet",
+    "extract_model_codes",
+    "compute_relevance_score",
+    "clean_text",
+    "normalize_url",
+]
