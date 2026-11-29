@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sku-price-comparator"
+version = "1.0.0"
+description = "采购SKU价格合理性比价系统 — 面向企业采购的联网市场比价与价格合理性分析桌面工具"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "PySide6>=6.8.0,<7.0.0",
+    "openpyxl>=3.1.5",
+    "python-docx>=1.1.2",
+    "httpx>=0.27.0",
+    "beautifulsoup4>=4.12.3",
+    "lxml>=5.3.0",
+    "certifi>=2024.8.30",
+    "Pillow>=11.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+build = [
+    "pyinstaller>=6.11.0",
+]
+
+[project.gui-scripts]
+sku-price-comparator = "src.main:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+markers = [
+    "live: 需要联网访问真实电商数据源的端到端测试（默认离线测试可跳过）",
+    "gui: 需要 Qt 界面的测试",
+]
