@@ -1,0 +1,38 @@
+# Python & Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+*.egg
+
+# Testing & Caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# PyInstaller Build & Generated Assets
+build/
+dist/
+*.spec.bak
+assets/app_icon.ico
+
+# Temporary / Exported Office Reports & Sample Outputs
+*.xlsx
+*.xlsm
+*.docx
+*.csv
+~$*
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
