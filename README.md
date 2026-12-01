@@ -1,5 +1,10 @@
 # 采购SKU价格合理性比价系统
 
+> **Windows 独立版直接下载（免安装 Python）**：
+> - 直接下载 `.exe`：[采购价格合理性比价系统.exe (`ProcurementSkuComparator-v1.0.0-win64.exe`, 60.67 MiB)](https://github.com/xiaolongzhu44/procurement-sku-comparator/releases/download/v1.0.0/ProcurementSkuComparator-v1.0.0-win64.exe)
+> - 发布页：[GitHub Releases (v1.0.0)](https://github.com/xiaolongzhu44/procurement-sku-comparator/releases/tag/v1.0.0)
+> - SHA256：`674309DBED1702821788763727710A9EE73B3D65D45E86BDCA4E887F22B570D5`
+
 面向企业采购审批、成本控制与审计留档的 Windows 桌面工具。导入采购 SKU 清单（Excel / CSV），自动从多个公开电商与 B2B 平台采集真实市场参考价，运用相关性评分与 IQR 四分位距算法剔除配件/离群噪音，实时计算市场基准价、偏差率与节资额，并一键导出可直接用于审批留档的 **Excel 比价明细表** 与 **Word 价格合理性说明报告**。
 
 ---
